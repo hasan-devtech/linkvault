@@ -1,0 +1,5 @@
+node_modules/
+playground/
+.env
+.env.test
+!.env.example
