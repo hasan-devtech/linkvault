@@ -1,5 +1,20 @@
+# Dependencies
 node_modules/
+
+# Learning playground
 playground/
+
+# Environment files
 .env
-.env.test
+.env.*
+
+# Environment templates
 !.env.example
+!.env.test.example
+!.env.migrate.example
+!.env.migrate.test.example
+# Testing
+coverage/
+
+# Logs
+*.log

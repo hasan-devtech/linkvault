@@ -1,17 +1,30 @@
 {
   "name": "linkvault",
   "version": "1.0.0",
-  "main": "index.js",
+  "private": true,
+  "description": "A URL shortening REST API built with Node.js and PostgreSQL.",
+  "main": "src/start.js",
   "scripts": {
     "start": "node src/start.js",
-    "test": "node --test "
+    "test": "node --test",
+    "migrate": "node-pg-migrate",
+    "migrate:up": "node-pg-migrate up --envPath .env.migrate",
+    "migrate:down": "node-pg-migrate down --envPath .env.migrate",
+    "migrate:test": "node-pg-migrate up --envPath .env.migrate.test"
   },
-  "keywords": [],
+  "keywords": [
+    "nodejs",
+    "postgresql",
+    "rest-api",
+    "url-shortener"
+  ],
   "author": "",
   "license": "ISC",
-  "description": "",
   "dependencies": {
     "dotenv": "^18.0.10",
     "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "node-pg-migrate": "^9.0.1"
   }
 }
